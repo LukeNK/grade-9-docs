@@ -1,0 +1,21 @@
+body 
+{
+	background-color: #333334;
+	color: #fefefe;
+}
+
+button
+{
+	background-color: #252525;
+	color :aliceblue;
+}
+button:hover
+{
+	background-color: #0377cf;
+}
+
+.container
+{
+	background-color: #1e1e1e;
+	border-color: #696969;
+}

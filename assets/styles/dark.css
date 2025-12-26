@@ -4,6 +4,12 @@ body
 	color: #fefefe;
 }
 
+a
+{
+	color: #fefefe;
+	/*text-decoration: none;*/
+}
+
 button
 {
 	background-color: #252525;
@@ -12,6 +18,11 @@ button
 button:hover
 {
 	background-color: #0377cf;
+}
+
+code
+{
+	color: #ff3232;
 }
 
 .container

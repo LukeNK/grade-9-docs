@@ -10,6 +10,7 @@ body
 h1, h2, h3, h4, h5, h6
 {
 	font-family: 'Comfortaa', cursive;
+	color: #0377cf;
 }
 p
 {
@@ -24,6 +25,10 @@ button
 	padding: 5px 10px 5px 10px;
 
 	transition: background-color 0.4s
+}
+code
+{
+	font-family: monospace;
 }
 
 .container
